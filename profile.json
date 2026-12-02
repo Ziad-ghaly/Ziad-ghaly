@@ -1,0 +1,118 @@
+{
+  "github": "Ziad-ghaly",
+  "name": "Ziad Ghaly",
+  "alias": "ZIAD",
+  "title_lines": [
+    "ZIAD",
+    "GHALY"
+  ],
+  "subtitle": "AI STUDENT · KAFR EL-SHEIKH UNI · EGYPT",
+  "motto": "CLOUD · AI · SOFTWARE",
+  "level": "LVL 03",
+  "plate_level": "LV.3",
+  "theme": "ice",
+  "version": 1,
+  "character": "assets/character.png",
+  "hud": {
+    "center_label": "HI-SCORE",
+    "right_label": "CREDIT 03"
+  },
+  "chips": [
+    {
+      "label": "JIDAR CO-FOUNDER",
+      "highlight": true
+    },
+    "CLOUD ENGINEER",
+    "SOFTWARE ENG.",
+    "AI DEVELOPER"
+  ],
+  "dialogue": [
+    "HEY TRAVELER! I'M ZIAD GHALY, CO-FOUNDER OF JIDAR & AN AI STUDENT @ KAFR EL-SHEIKH UNIVERSITY.",
+    "AT JIDAR WE BUILD AN AI-POWERED WAF THAT INSPECTS SERVER REQUESTS RIGHT AT THE ORIGIN, IN UNDER 2MS.",
+    [
+      "SILVER MEDALIST @ HUAWEI ICT COMPETITION (CLOUD).",
+      "PITCHED @ SPARK TANK (E-JUST) & V-LAB (TECHNE).",
+      "HACKED @ HACKATHON EGYPT & CREATIVA MANS TECH."
+    ],
+    [
+      "CLOUD, AI & SOFTWARE... WITH VFX ON THE SIDE.",
+      "> CHOOSE YOUR NEXT MOVE BELOW!"
+    ]
+  ],
+  "buttons": [
+    {
+      "label": "LINKEDIN",
+      "url": "https://linkedin.com/in/ziadghaly"
+    },
+    {
+      "label": "EMAIL ME",
+      "url": "mailto:ziadghaly03@gmail.com"
+    },
+    {
+      "label": "FOLLOW",
+      "url": "https://github.com/Ziad-ghaly"
+    }
+  ],
+  "quests": [
+    {
+      "tag": "MAIN",
+      "title": "CO-FOUNDER",
+      "sub": "JIDAR - AI-POWERED WAF - FEB 2026 - PRESENT"
+    },
+    {
+      "tag": "GUILD",
+      "title": "HR MEMBER",
+      "sub": "MICROSOFT STUDENT CLUB - KAFR EL-SHEIKH UNI - 2026"
+    },
+    {
+      "tag": "GUILD",
+      "title": "COMMITTEE MEMBER",
+      "sub": "IEEE PYTHON FOR AI COMMITTEE - 2025-2026"
+    },
+    {
+      "tag": "MAIN",
+      "title": "B.SC. ARTIFICIAL INTELLIGENCE",
+      "sub": "KAFR EL-SHEIKH UNIVERSITY - CLASS OF 2028"
+    }
+  ],
+  "sections": {
+    "achievements": true
+  },
+  "achievements": [
+    {
+      "issuer": "HUAWEI ICT COMP.",
+      "title": "SILVER MEDAL",
+      "detail": "CLOUD TRACK"
+    },
+    {
+      "issuer": "SPARK TANK",
+      "title": "TECH INNOVATOR",
+      "detail": "E-JUST - MAR 2026"
+    },
+    {
+      "issuer": "AUC V-LAB",
+      "title": "AI & DEEP TECH",
+      "detail": "TECHNE ALEX OCT 2026"
+    }
+  ],
+  "skills": [
+    "py",
+    "cpp",
+    "go",
+    "rust",
+    "pytorch",
+    "tensorflow",
+    "opencv",
+    "flutter",
+    "dart",
+    "react",
+    "supabase",
+    "docker",
+    "linux",
+    "git",
+    "github",
+    "vscode",
+    "pr",
+    "ps"
+  ]
+}
